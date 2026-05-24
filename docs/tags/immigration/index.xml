@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Immigration on sinfalta</title>
-    <link>https://sinfalta.github.io/tags/immigration/</link>
+    <link>http://localhost:1313/tags/immigration/</link>
     <description>Recent content in Immigration on sinfalta</description>
     <generator>Hugo -- 0.157.0-DEV</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 14 Jan 2024 07:07:07 +0100</lastBuildDate>
-    <atom:link href="https://sinfalta.github.io/tags/immigration/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/immigration/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Canadian Immigration Patterns</title>
-      <link>https://sinfalta.github.io/posts/2025-05-01-canadian-immigration-patterns/</link>
+      <link>http://localhost:1313/posts/2025-05-01-canadian-immigration-patterns/</link>
       <pubDate>Sun, 14 Jan 2024 07:07:07 +0100</pubDate>
-      <guid>https://sinfalta.github.io/posts/2025-05-01-canadian-immigration-patterns/</guid>
+      <guid>http://localhost:1313/posts/2025-05-01-canadian-immigration-patterns/</guid>
       <description>&lt;p&gt;This write-up discusses Canadian immigration numbers available from public sources.
 The biggest issue is that Canadian government bodies (Employment and Social Development Canada, IRCC, Statistics Canada, etc.) frequently change the format of the data they publish and often decommission websites they consider obsolete.&lt;/p&gt;
 &lt;h2 id=&#34;temporary-resident-arrivals&#34;&gt;Temporary resident arrivals&lt;/h2&gt;

@@ -104,7 +104,7 @@ Let's focus on the post-2015 data.
 Temporary Residents: Temporary Foreign Worker Program (TFWP) and International Mobility Program (IMP) Work Permit Holders – Monthly IRCC Updates
 https://open.canada.ca/data/en/dataset/360024f2-17e9-4558-bfc1-3616485d65b9
 
-Check the list of occupations here.
+Check the list of occupations [here](./tfw-professions.txt).
 
 TFWPs issued 2015-2024:
 
@@ -424,8 +424,8 @@ But, really, are other countries doing better? Let's look at the USA.
 
 || Tax returns | GDP | GDP per worker
 |-|-|-|-|
-|2014|27,534,730|17,610,000,000,000|119,959|
-|2022|30,879,380|26,100,000,000,000|169,701|
+|2014|146,606,578|17,610,000,000,000|119,959|
+|2022|153,801,397|26,100,000,000,000|169,701|
 
 Sources:
 
